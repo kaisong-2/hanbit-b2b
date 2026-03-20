@@ -1,0 +1,107 @@
+{
+  "title": "한빛미디어 B2B 기업교육 랜딩페이지 목업",
+  "stories": [
+    {
+      "id": "US-001",
+      "title": "프로젝트 설정 및 빌드 환경",
+      "priority": 1,
+      "passes": true,
+      "acceptanceCriteria": [
+        "package.json에 dev, build, start 스크립트가 존재",
+        "npm run build가 에러 없이 완료",
+        "src/app/page.tsx가 존재하고 모든 섹션 컴포넌트를 import"
+      ]
+    },
+    {
+      "id": "US-002",
+      "title": "신뢰 구축 섹션 (TrustSection)",
+      "priority": 2,
+      "passes": true,
+      "acceptanceCriteria": [
+        "src/components/TrustSection.tsx 파일 존재",
+        "6가지 신뢰 이유 항목 표시 (30년 노하우, 저자 직강 등)",
+        "파트너사 로고 영역 포함",
+        "반응형 레이아웃 (모바일/데스크톱)"
+      ]
+    },
+    {
+      "id": "US-003",
+      "title": "교육 솔루션 섹션 (SolutionSection)",
+      "priority": 3,
+      "passes": true,
+      "acceptanceCriteria": [
+        "src/components/SolutionSection.tsx 파일 존재",
+        "3가지 솔루션 카드 (영상+도서 통합, 학습관리, 컨설팅)",
+        "각 카드에 아이콘, 제목, 설명 포함"
+      ]
+    },
+    {
+      "id": "US-004",
+      "title": "커리큘럼 레벨 섹션 (CurriculumSection)",
+      "priority": 4,
+      "passes": true,
+      "acceptanceCriteria": [
+        "src/components/CurriculumSection.tsx 파일 존재",
+        "4단계 레벨 표시 (입문/초급, 중급/실무, 고급/심화, 경영/리더)",
+        "각 레벨에 대표 과목/주제 포함"
+      ]
+    },
+    {
+      "id": "US-005",
+      "title": "게이트 콘텐츠 섹션 (GatedContentSection)",
+      "priority": 5,
+      "passes": true,
+      "acceptanceCriteria": [
+        "src/components/GatedContentSection.tsx 파일 존재",
+        "3종 게이트 콘텐츠 카드 (샘플 커리큘럼 PDF, 사례집, 체험 강의)",
+        "각 카드에 CTA 버튼과 리드 수집용 이메일 입력 필드 포함",
+        "모달 또는 인라인 폼으로 연락처 입력 UI 존재"
+      ]
+    },
+    {
+      "id": "US-006",
+      "title": "도입 프로세스 섹션 (ProcessSection)",
+      "priority": 6,
+      "passes": true,
+      "acceptanceCriteria": [
+        "src/components/ProcessSection.tsx 파일 존재",
+        "4단계 프로세스 시각화 (상담→설계→실행→평가)",
+        "단계 간 화살표 또는 연결 시각요소"
+      ]
+    },
+    {
+      "id": "US-007",
+      "title": "문의 폼 섹션 (ContactSection)",
+      "priority": 7,
+      "passes": true,
+      "acceptanceCriteria": [
+        "src/components/ContactSection.tsx 파일 존재",
+        "폼 필드: 회사명, 담당자명, 이메일, 전화번호, 관심 교육 분야, 예상 인원, 메시지",
+        "폼 제출 시 클라이언트 사이드 유효성 검증 동작",
+        "제출 성공 시 감사 메시지 표시 (백엔드 없이 UI만)"
+      ]
+    },
+    {
+      "id": "US-008",
+      "title": "푸터 (Footer)",
+      "priority": 8,
+      "passes": true,
+      "acceptanceCriteria": [
+        "src/components/Footer.tsx 파일 존재",
+        "회사 정보, 연락처, SNS 링크, 저작권 표시 포함"
+      ]
+    },
+    {
+      "id": "US-009",
+      "title": "전체 페이지 조립 및 빌드 성공",
+      "priority": 9,
+      "passes": true,
+      "acceptanceCriteria": [
+        "src/app/page.tsx가 모든 섹션을 올바른 순서로 조립",
+        "섹션 순서: Header → Hero → Trust → Solution → Curriculum → GatedContent → Process → Contact → Footer",
+        "npm run build가 에러 없이 완료",
+        "TypeScript 컴파일 에러 0개"
+      ]
+    }
+  ]
+}
